@@ -3,4 +3,4 @@ Grading will be based on homework assignments and in-class assigment that requir
 
 # Late submissions
 
-Students with excused absences are still expected to complete and submit homework assignments on time. Homework assignments that are submitted late will receive 75% credit if submitted within 24 hours of the due date, 50% credit if submitted within 48 hours, 25% credit within 72 hours, and zero credit thereafter.
+Students with excused absences are still expected to complete and submit homework assignments on time.  Each student is allotted two "late submission tokens" that will allow you to submit a homework assignment up to 72 hours after the due date/time without penalty. Zero credit will be awarded for late submissions without a "token" or beyond the 72 hour extension.
