@@ -3,7 +3,7 @@
 Students are expected to:
 
  1. Adhere to the [Duke Compact](https://returnto.duke.edu/the-duke-compact/) for sustaining a safe and healthy campus
- 1. Adhere to the [Duke Community Standard](https://studentaffairs.duke.edu/conduct/about-us/duke-community-standard) (see "Academic Integrity" below). A zero tolerance policy is in effect: any assignments violating the Standard will receive a zero grade.
+ 1. Adhere to the [Duke Community Standard](https://registrar.duke.edu/Duke-Community-Standard) (see "Academic Integrity" below). A zero tolerance policy is in effect: any assignments violating the Standard will receive a zero grade.
  1. Come to class on time.
  1. Read assigned readings before lecture.
  1. Submit homework and projects by their due dates.
@@ -19,4 +19,4 @@ Students who will miss a class session due to religious observance should submit
 
 ## Academic Integrity
 
-All students are expected to adhere to, and have an obligation to act, in accordance with the Duke Community Standard. For more information about the community standard please refer to the documents available at: https://studentaffairs.duke.edu/conduct/about-us/duke-community-standard. Strict adherence to the plagiarism policy described in the Community Standard will be observed. Any violations of the community standard will be referred to the undergraduate judicial board. Students are encouraged to study together and discuss the course material.
+All students are expected to adhere to, and have an obligation to act, in accordance with the Duke Community Standard. For more information about the community standard please refer to the documents available at: https://trinity.duke.edu/undergraduate/academic-policies/community-standard-student-conduct. Strict adherence to the plagiarism policy described in the Community Standard will be observed. Any violations of the community standard will be referred to the undergraduate judicial board. Students are encouraged to study together and discuss the course material.
