@@ -7,7 +7,7 @@ Students are expected to:
  1. Come to class on time.
  1. Read assigned readings before lecture.
  1. Submit homework and projects by their due dates.
- 1. Make sure you understand what’s going on with every lecture. Lectures and related assignment, build on earlier material so failure to grasp key concepts from a single lecture can easily send you off the rails in later lectures. If something is unclear please discuss it with the instructor or TA!
+ 1. Keep up with the material. Lectures and related assignment, build on earlier material so failure to grasp key concepts from a single lecture can easily send you off the rails in later lectures. If something is unclear please discuss it with the instructor or TA!
 
 
 ## Missed class time 

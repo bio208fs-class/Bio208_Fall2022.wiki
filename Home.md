@@ -8,3 +8,8 @@
 * [[Syllabus]]
 * [[Grading]]
 * [[Expectations and Policies]]
+
+
+## Lecture Notes
+
+* [[Lecture-01:-Introduction-and-course-overview]]
