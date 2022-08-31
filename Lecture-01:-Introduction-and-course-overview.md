@@ -8,6 +8,7 @@
 
 * Local computing
   * [Understanding your computer's file system](https://github.com/bio208fs-class/Bio208_Fall2022/blob/master/workbook/local-filesystems.md) 
+  * [Using the terminal](https://github.com/bio208fs-class/Bio208_Fall2022/blob/master/workbook/local-terminal.md)
   * [Navigating the file system from the terminal](https://github.com/bio208fs-class/Bio208_Fall2022/blob/master/workbook/navigating-the-file-system.md)
   * [Finding files using wildcards](https://github.com/bio208fs-class/Bio208_Fall2022/blob/master/workbook/globbing.md)
 
