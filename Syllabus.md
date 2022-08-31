@@ -21,6 +21,9 @@
 * Introduction to Python
 * Introduction to R
 * Data visualization
+* Summary statistics
+* Clustering
+* Curve fitting
 
 
 
