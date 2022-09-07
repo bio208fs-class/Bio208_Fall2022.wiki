@@ -95,4 +95,10 @@
 
   * [Regular expressions in Grep](https://linuxize.com/post/regular-expressions-in-grep/)
 
+* Download the FASTA files and GFF annotation file for the [Yeast reference genome assembly](https://www.ncbi.nlm.nih.gov/genome/?term=Saccharomyces+cerevisiae) to your VM
+
+  * Show how to use `grep` to compute the nucleotide composition of the yeast genome (# of A, T, G, and C) [remember to ignore case]
+  * Show how to use the unix tools `grep`, `cut`, `sort`, and `uniq` to compute a list of all the recognized types of features in the yeast genome
+  * How many genes are annotated on yeast chromosome I (NC_001133.9)
+
 
