@@ -86,6 +86,11 @@
 
     For each paper: a) ) What "takeaways" did you come away with from reading the paper?; b) create a list of terms or concepts you found unclear or confusing or that you think need further explanation
 
+* Work through the following tutorial (nothing to submit):
+
+  * [The Linux Command Line for Beginners](https://ubuntu.com/tutorials/command-line-for-beginners) -- ignore the bits about how to launch a terminal. Since you're accessing your Linux VM remotely via SSH or VSCode you'll already be working at the terminal when you login.
+
+
 
 
 
