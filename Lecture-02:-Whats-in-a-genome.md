@@ -82,13 +82,15 @@
 
     1. Snyder M, Gerstein M. Genomics. Defining genes in the genomics era. Science. 2003 Apr 11;300(5617):258-60. doi: 10.1126/science.1084354. PMID: 12690176.
 
-    2. Spieth J, Lawson D, Davis P, Williams G, Howe K. Overview of gene structure in C. elegans. WormBook. 2014 Oct 29:1-18. doi: 10.1895/wormbook.1.65.2. PMID: 25368915; PMCID: PMC5402220.
+    2. Brent MR. How does eukaryotic gene prediction work? Nat Biotechnol. 2007 Aug;25(8):883-5. doi: 10.1038/nbt0807-883. PMID: 17687368.
 
     For each paper: a) ) What "takeaways" did you come away with from reading the paper?; b) create a list of terms or concepts you found unclear or confusing or that you think need further explanation
 
 * Work through the following tutorial (nothing to submit):
 
-  * [The Linux Command Line for Beginners](https://ubuntu.com/tutorials/command-line-for-beginners) -- ignore the bits about how to launch a terminal. Since you're accessing your Linux VM remotely via SSH or VSCode you'll already be working at the terminal when you login.
+  * [The Linux Command Line for Beginners](https://ubuntu.com/tutorials/command-line-for-beginners) -- Read section 1-6. Ignore the bits about how to launch a terminal; since you're accessing your Linux VM remotely via SSH or VSCode you'll already be working at the terminal when you login.
+
+  * [Regular expressions in Grep](https://linuxize.com/post/regular-expressions-in-grep/)
 
 
 
