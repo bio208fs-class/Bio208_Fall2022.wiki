@@ -69,10 +69,13 @@
 * Upload a file from your laptop to your VM using an SFTP client (Cyberduck)
 * Download a file from the web directly to your VM using `wget`
 * Illustrate how we can count characters, words, and lines using `wc`
-* String matching, counting, and filtering using `grep`
+* String matching, counting, and filtering using `grep`  
+* Special characters such as `\n`, `\t`
 * Manipulating columnar data using `cut`
 * Sorting data using `sort`
 * Finding unique elements using `set`
+* Redirection operators: `>`, `>>`, `<`
+* Pipes
 
 
 
@@ -91,8 +94,5 @@
   * [The Linux Command Line for Beginners](https://ubuntu.com/tutorials/command-line-for-beginners) -- Read section 1-6. Ignore the bits about how to launch a terminal; since you're accessing your Linux VM remotely via SSH or VSCode you'll already be working at the terminal when you login.
 
   * [Regular expressions in Grep](https://linuxize.com/post/regular-expressions-in-grep/)
-
-
-
 
 
