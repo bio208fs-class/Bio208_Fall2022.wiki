@@ -13,3 +13,4 @@
 ## Lecture Notes
 
 * [[Lecture-01:-Introduction-and-course-overview]]
+* [[Lecture-02:-Whats-in-a-genome]]

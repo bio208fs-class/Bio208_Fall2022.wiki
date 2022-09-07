@@ -15,10 +15,6 @@
 * Remote computing
   * Review your VM settings on the Duke [Virtual Computing Manager](https://vcm.duke.edu/) site
   * [Log into your virtual machine using SSH](https://github.com/bio208fs-class/Bio208_Fall2022/blob/master/workbook/ssh-duke-vm.md)
-  * [Working with remote files](https://github.com/bio208fs-class/Bio208_Fall2022/blob/master/workbook/remote-files.md)
-    * [Configuring VS Code for Remote Development](https://github.com/bio208fs-class/Bio208_Fall2022/blob/master/workbook/remote-development-vscode.md)
-    * [VS Code Tips](https://github.com/bio208fs-class/Bio208_Fall2022/blob/master/workbook/vscode-tips.md)
- 
 
 ## Resources
 
