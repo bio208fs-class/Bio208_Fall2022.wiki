@@ -36,7 +36,7 @@
 
 * Looping or iterating at the command line using `for` loops or `parallel`
 
-* Introduction to `awk` [time allowing]
+* Introduction to [`awk`](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-awk/awk.md) [time allowing]
 
 * See the [GNU Coreutils manual](https://www.gnu.org/software/coreutils/manual/html_node/index.html#SEC_Contents) for additional details
 
