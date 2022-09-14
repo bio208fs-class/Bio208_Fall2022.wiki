@@ -38,7 +38,7 @@
 
 * Introduction to `awk` [time allowing]
 
-* See Computing Skills for Biologists, Chap 01 for additional examples
+* See Computing Skills for Biologists, Chap 01 for additional examples and the [GNU Coreutils manual](https://www.gnu.org/software/coreutils/manual/html_node/index.html#SEC_Contents) for additional details
 
 
 
