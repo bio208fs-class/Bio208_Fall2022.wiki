@@ -68,7 +68,7 @@
   1. Show how to compute the number of genes that are annotated on yeast chromosome I (NC_001133.9)
   1. Create a file that gives the unique set of "seqids" (=Chromosomes) frp, column 1 of the GFF file
   1. CHALLENGING: Show how to use a for loop or the `parallel` command to compute the number of genes annotated on each chromosome
-  1. MORE CHALLENGING: Show how to compute a table from the GFF files that gives the number of each feature type on each chromosome. Feature types should be the rows of the table, chromosomes should be the columns of the table.
+  1. MORE CHALLENGING: Show how to compute a table from the GFF files that gives the number of each feature type on each chromosome. Feature types should be the rows of the table, chromosomes should be the columns of the table. Note that this is similar, but not identical to, Table 2 in the "Life with 6000 genes" paper that you previously read.
 
 Submit your answers for the above computing tasks as a plain text file, with "code blocks" delimited in "markdown" style with three backticks as shown below:
 
