@@ -73,7 +73,7 @@
 * Special characters such as `\n`, `\t`
 * Manipulating columnar data using `cut`
 * Sorting data using `sort`
-* Finding unique elements using `set`
+* Finding unique elements using `uniq`
 * Redirection operators: `>`, `>>`, `<`
 * Pipes
 
@@ -87,18 +87,11 @@
 
     2. Brent MR. How does eukaryotic gene prediction work? Nat Biotechnol. 2007 Aug;25(8):883-5. doi: 10.1038/nbt0807-883. PMID: 17687368.
 
-    For each paper: a) ) What "takeaways" did you come away with from reading the paper?; b) create a list of terms or concepts you found unclear or confusing or that you think need further explanation
+    For each paper: a) What "takeaways" did you come away with from reading the paper?; b) create a list of terms or concepts you found unclear or confusing or that you think need further explanation
 
 * Work through the following tutorial (nothing to submit):
 
   * [The Linux Command Line for Beginners](https://ubuntu.com/tutorials/command-line-for-beginners) -- Read section 1-6. Ignore the bits about how to launch a terminal; since you're accessing your Linux VM remotely via SSH or VSCode you'll already be working at the terminal when you login.
 
   * [Regular expressions in Grep](https://linuxize.com/post/regular-expressions-in-grep/)
-
-* Download the FASTA files and GFF annotation file for the [Yeast reference genome assembly](https://www.ncbi.nlm.nih.gov/genome/?term=Saccharomyces+cerevisiae) to your VM
-
-  * Show how to use `grep` to compute the nucleotide composition of the yeast genome (# of A, T, G, and C) [remember to ignore case]
-  * Show how to use the unix tools `grep`, `cut`, `sort`, and `uniq` to compute a list of all the recognized types of features in the yeast genome
-  * How many genes are annotated on yeast chromosome I (NC_001133.9)
-
 
