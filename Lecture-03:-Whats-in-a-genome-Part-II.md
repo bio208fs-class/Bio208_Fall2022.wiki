@@ -1,7 +1,7 @@
 
 ## Biological topics
 
-* Besides protein-coding genes, what other types of functional elements are found in genomes?
+* What types of functional features are annotated in genomes?
 * Gene ontology
 
 
