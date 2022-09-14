@@ -73,13 +73,13 @@
 Submit your answers for the above computing tasks as a plain text file, with "code blocks" delimited in "markdown" style with three backticks as shown below:
 
 ````
-1. Computing the size of the GFF file:
+1. Computing the size of the Yeast GFF file:
 
 ```
-.... your commands here ...
+... your computations here ...
 ```
 
-2. List of feature types:
+2. List of Yeast annnotation feature types:
 
 ```
 ... your computations here ...
