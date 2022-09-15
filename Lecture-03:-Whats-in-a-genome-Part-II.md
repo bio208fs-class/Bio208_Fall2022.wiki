@@ -41,6 +41,10 @@
 * See the [GNU Coreutils manual](https://www.gnu.org/software/coreutils/manual/html_node/index.html#SEC_Contents) for additional details
 
 
+## Post class lecture notes with examples
+
+* [Lecture notes: Class Session 3](https://github.com/bio208fs-class/Bio208_Fall2022/blob/main/workbook/lecture03-notes.md)
+
 
 ## Assignment 03
 
