@@ -64,15 +64,21 @@
 
 * Read "Computing Skills for Biologists", Chap 01 
 
-* Download  the [Yeast reference genome GFF annotation file from NCBI](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_genomic.gff.gz) to your VM. It worth keeping a browser tab open with the [GFF Specification](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) for reference.
 
-  1. Show how to compute the size of this uncompressed GFF file
-  1. Show how to use unix command line tools to compute a list of all the recognized types of features in the yeast genome
-  1. Show how to create a derived GFF file that contains only gene features
-  1. Show how to compute the number of genes that are annotated on yeast chromosome I (NC_001133.9)
-  1. Create a file that gives the unique set of "seqids" (=Chromosomes) frp, column 1 of the GFF file
-  1. CHALLENGING: Show how to use a for loop or the `parallel` command to compute the number of genes annotated on each chromosome
-  1. MORE CHALLENGING: Show how to compute a table from the GFF files that gives the number of each feature type on each chromosome. Feature types should be the rows of the table, chromosomes should be the columns of the table. Note that this is similar, but not identical to, Table 2 in the "Life with 6000 genes" paper that you previously read.
+  1. Show how to create a directory called `lecture03` in your home directory 
+  2. Show how to create two subdirectories `~/lecture03/example_data` and `~/lecture03/tmpdir`
+  3. Use `echo` and the output redirection operator `>` to create a file in `~/lecture03/tmpdir`  called `thomas_paine.txt` that contains the phrase "These are the times..."
+  4. Show how to move `thomas_paine.txt` to your home directory
+  5. Show how to delete the directory `lecture03/tmpdir` 
+  6. Show how to use `wget` to download the reference genome (FASTA format) and associated GFF annotation for S. cerevisiae from [NCBI](https://www.ncbi.nlm.nih.gov/genome/?term=s+cerevisiae%5Borgn%5D), saving the data in `lecture03/example_data`
+  7. Show how to use `gunzip` to decompress the FASTA and GFF files you downloaded
+  8. In your home directory create symbolic links, `yeast_genome.fna` and `yeast_annotation.gff`, to the source files in `lecture03/example_data`
+  9. Show how to compute the size of the uncompressed yeast GFF file
+  10. Show how to create a file that gives the unique set of "seqids" (=Chromosomes) from column 1 of the GFF file
+  11. Show how to use unix command line tools `grep`, `cut`, `sort`, and `uniq` to compute a list of all the recognized types of features in the yeast genome (each feature type should appear only once in your list)
+  12. Show how to derive a GFF file from `yeast_annotation.gff` that contains only features found on yeast chromosome I (NC_001133.9)
+  13. Show how to compute the number of genes that are annotated on yeast chromosome I (NC_001133.9)
+
 
 Submit your answers for the above computing tasks as a plain text file, with "code blocks" delimited in "markdown" style with three backticks as shown below:
 
