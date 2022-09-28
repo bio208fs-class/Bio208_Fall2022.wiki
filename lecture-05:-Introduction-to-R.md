@@ -8,14 +8,7 @@
     * Commercial: EndNote, Papers, Mendeley
     * Non-commercial: JabRef, BibDesk
 
-## Example data sets
 
-  * *Saccharomyces cerevisiae* genes, mRNAs, and transcripts (derived from the reference genome GFF annotation file for strain S228c)
-    * [`saccharomyces_genes_mRNAs_exons.tsv`](https://github.com/Bio724/Bio724-Example-Data/raw/main/saccharomyces_genes_mRNAs_exons.tsv) -- tab-delimited file
-    * [`saccharomyces_assembly_info.tsv`](https://github.com/Bio724/Bio724-Example-Data/raw/main/saccharomyces_assembly_info.tsv) -- a tab-delimited file of assembly stats for the S. cerevisiae reference genome
-  * *Cryptococcus neoformans var. neoformans* genes, mRNAs, and transcripts (derived from the reference genome GFF annotation file for strain JEC21)
-    * [`cryptococcus_genes_mRNAs_exons.tsv`](https://github.com/Bio724/Bio724-Example-Data/raw/main/cryptococcus_genes_mRNAs_exons.tsv) -- tab-delimited file
-    * [`cryptococcus_assembly_info.tsv`](https://github.com/Bio724/Bio724-Example-Data/raw/main/cryptococcus_assembly_info.tsv) -- a tab-delimited file of assembly stats for the *C. neoformans var. neoformans* reference genome
 
 ## Introduction to R
 
@@ -41,25 +34,31 @@
 
 ## Slides and Lecture notes
 
-* [Intro to R Slides](./R-intro.pdf)
+* [Intro to R Slides](https://github.com/Bio724/Bio724-Lecture-Notes/raw/main/lecture-intro-R/R-intro.pdf)
 
-* [Intro to ggplot slides](./ggplot-intro-slides.pdf)
+* [Intro to ggplot slides](https://github.com/Bio724/Bio724-Lecture-Notes/raw/main/lecture-ggplot-dplyr/ggplot-intro-slides.pdf)
     - [ggplot cheat sheet](https://github.com/rstudio/cheatsheets/blob/main/data-visualization-2.1.pdf)
 
-* [Intro to dplyr slides](./dplyr-intro-slides.pdf)
+* [Intro to dplyr slides](https://github.com/Bio724/Bio724-Lecture-Notes/raw/main/lecture-ggplot-dplyr/dplyr-intro-slides.pdf)
     - [dplyr cheat sheet](https://github.com/rstudio/cheatsheets/blob/main/data-transformation.pdf)
 
+## Example data sets
 
-## Readings
-
-* Read and work through the examples in Chapters 2-4, 6, 7 in [Statistical Computing for Biologists](https://bio723-class.github.io/Bio723-book/index.html)
-
-* Computing Skills for Biologists
-  * Chapter 8, sections 8.1 - 8.9
-  * Chapter 9
+  * *Saccharomyces cerevisiae* genes, mRNAs, and transcripts (derived from the reference genome GFF annotation file for strain S228c)
+    * [`saccharomyces_genes_mRNAs_exons.tsv`](https://github.com/Bio724/Bio724-Example-Data/raw/main/saccharomyces_genes_mRNAs_exons.tsv) -- tab-delimited file
+    * [`saccharomyces_assembly_info.tsv`](https://github.com/Bio724/Bio724-Example-Data/raw/main/saccharomyces_assembly_info.tsv) -- a tab-delimited file of assembly stats for the S. cerevisiae reference genome
+  * *Cryptococcus neoformans var. neoformans* genes, mRNAs, and transcripts (derived from the reference genome GFF annotation file for strain JEC21)
+    * [`cryptococcus_genes_mRNAs_exons.tsv`](https://github.com/Bio724/Bio724-Example-Data/raw/main/cryptococcus_genes_mRNAs_exons.tsv) -- tab-delimited file
+    * [`cryptococcus_assembly_info.tsv`](https://github.com/Bio724/Bio724-Example-Data/raw/main/cryptococcus_assembly_info.tsv) -- a tab-delimited file of assembly stats for the *C. neoformans var. neoformans* reference genome
 
 
 ## Assignment
+
+* Read and work through the examples in Chapters 2-4, 6, 7 in [Statistical Computing for Biologists](https://bio723-class.github.io/Bio723-book/index.html)
+
+* Read and work through the examples in the following sections of "Computing Skills for Biologists"
+  * Chapter 8, sections 8.1 - 8.9
+  * Chapter 9
 
 
 1. Create an R Markdown notebook  that illustrates the following features of the Markdown format. 
