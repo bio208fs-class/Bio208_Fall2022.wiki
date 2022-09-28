@@ -1,0 +1,98 @@
+
+
+## Practical tools
+
+* Manage your scholarly references using reference manager software
+  * [Zotero](https://www.zotero.org/) -- free and open source. Integrates with your browser and MS Word, Google Docs, and Libre Office. My recommendation.
+  * Some Other references managers
+    * Commercial: EndNote, Papers, Mendeley
+    * Non-commercial: JabRef, BibDesk
+
+## Example data sets
+
+  * *Saccharomyces cerevisiae* genes, mRNAs, and transcripts (derived from the reference genome GFF annotation file for strain S228c)
+    * [`saccharomyces_genes_mRNAs_exons.tsv`](https://github.com/Bio724/Bio724-Example-Data/raw/main/saccharomyces_genes_mRNAs_exons.tsv) -- tab-delimited file
+    * [`saccharomyces_assembly_info.tsv`](https://github.com/Bio724/Bio724-Example-Data/raw/main/saccharomyces_assembly_info.tsv) -- a tab-delimited file of assembly stats for the S. cerevisiae reference genome
+  * *Cryptococcus neoformans var. neoformans* genes, mRNAs, and transcripts (derived from the reference genome GFF annotation file for strain JEC21)
+    * [`cryptococcus_genes_mRNAs_exons.tsv`](https://github.com/Bio724/Bio724-Example-Data/raw/main/cryptococcus_genes_mRNAs_exons.tsv) -- tab-delimited file
+    * [`cryptococcus_assembly_info.tsv`](https://github.com/Bio724/Bio724-Example-Data/raw/main/cryptococcus_assembly_info.tsv) -- a tab-delimited file of assembly stats for the *C. neoformans var. neoformans* reference genome
+
+## Introduction to R
+
+* Why learn R?
+* Getting oriented in RStudio
+* Using R as a calculator
+* Introduction to data types and data structures in R
+  * Vectors
+  * Lists
+  * Data frames
+* Show how to install a package in R
+  * Install the tidyverse "meta-package"
+  * Install the knitr package
+* Introduction to R notebooks and R Markdown
+* Load some  data into R 
+* Introduction to ggplot
+  * Strip plots
+  * Histograms
+  * Box plots
+  * Scatter plots
+* Introduction to dplyr for data wrangling
+
+
+## Slides and Lecture notes
+
+* [Intro to R Slides](./R-intro.pdf)
+
+* [Intro to ggplot slides](./ggplot-intro-slides.pdf)
+    - [ggplot cheat sheet](https://github.com/rstudio/cheatsheets/blob/main/data-visualization-2.1.pdf)
+
+* [Intro to dplyr slides](./dplyr-intro-slides.pdf)
+    - [dplyr cheat sheet](https://github.com/rstudio/cheatsheets/blob/main/data-transformation.pdf)
+
+
+## Readings
+
+* Read and work through the examples in Chapters 2-4, 6, 7 in [Statistical Computing for Biologists](https://bio723-class.github.io/Bio723-book/index.html)
+
+* Computing Skills for Biologists
+  * Chapter 8, sections 8.1 - 8.9
+  * Chapter 9
+
+
+## Assignment
+
+
+1. Create an R Markdown notebook  that illustrates the following features of the Markdown format. 
+
+    For a detailed discussion of R Markdown formatting see the [R Markdown Manual](https://bookdown.org/yihui/rmarkdown/markdown-syntax.html). For a quick overview, see the [R Markdown Cheatsheet](https://github.com/rstudio/cheatsheets/blob/main/rmarkdown.pdf).
+
+    Submit this as an R markdown document named `netid-assignment-05-partI.Rmd` (replace `netid` with your actual netid).
+
+
+     * Includes a title and author (your name and NetID)
+
+     * Has first, second, and third level headers
+
+     * Includes a un-ordered list with at least two levels
+
+     * Includes an ordered (numbered) list with at least two levels
+
+     * Includes emphasized (italic), bold, and verbatim (monospaced) text.
+
+     * Includes a hyperlink to a [website](https://www.youtube.com/watch?v=dQw4w9WgXcQ).
+
+     * Includes a footnote.
+
+     * Includes an R code block illustrating some numerical computations.
+
+
+<!-- 2. Using the  data file `cryptococcus_genes_mRNAs_exons.tsv`, derived from the GFF annotation of the fungal pathogen *Cryptococcus deneoformans*, to compute the following. 
+
+      * Generate a histogram showing the lengths of genes in *Cryptococcus*
+      * Compute the mean and median length of a gene in *Cryptococcus*
+      * Compute the standard deviation of gene length in *Cryptococcus*
+      * Generate a histogram showing the lengths of exons in *Cryptococcus*
+      * Compute the mean and median length of an exon in *Cryptococcus*
+      * Generate a boxplot comparing the distribution of exons lengths across different chromosomes in *Cryptococcus*
+
+    Submit these computations in an R markdown document named `netid-assignment-05-partII.Rmd` (replace `netid` with your actual netid). -->
