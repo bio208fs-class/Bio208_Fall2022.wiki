@@ -4,7 +4,7 @@
 
 * Manage your scholarly references using reference manager software
   * [Zotero](https://www.zotero.org/) -- free and open source. Integrates with your browser and MS Word, Google Docs, and Libre Office. My recommendation.
-  * Some Other references managers
+  * Some other references manager tools
     * Commercial: EndNote, Papers, Mendeley
     * Non-commercial: JabRef, BibDesk
 
