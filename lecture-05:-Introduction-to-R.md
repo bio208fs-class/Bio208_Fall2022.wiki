@@ -84,6 +84,15 @@
 
      * Includes an R code block illustrating some numerical computations.
 
+2. Using the data you gathered for [Assignment 01](https://github.com/bio208fs-class/Bio208_Fall2022/wiki/Lecture-01%3A-Introduction-and-course-overview#assignment-01) create a tab-delimited file with three columns: 1) Species Name; 2) Genome size in bases; 3) Estimated number of genes. Name this file `netid-genomesize-vs-genenumber.tsv` (replace `netid` with your actual netid).
+
+    Using the data file you created, show how to create a scatter plot using functions from the `ggplot` library that shows the relationship between genome size (x-axis) and the number of genes (y-axis).  Show your work in a data file `netid-assignment-05-partII.Rmd` (replace `netid` with your actual netid).
+
+    Submit your TSV file and the markdown file.
+
+    Submit a document (PDF file preferred) that gives the citations for the papers you used as sources for your table.
+
+
 
 <!-- 2. Using the  data file `cryptococcus_genes_mRNAs_exons.tsv`, derived from the GFF annotation of the fungal pathogen *Cryptococcus deneoformans*, to compute the following. 
 
