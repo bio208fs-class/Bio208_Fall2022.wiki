@@ -90,7 +90,7 @@
 
     Submit your TSV file and the markdown file.
 
-    Submit a document (PDF file preferred) that gives the citations for the papers you used as sources for your table.
+    In addition, submit a document (PDF file preferred) that gives the citations for the papers you used as sources for your table.
 
 
 
