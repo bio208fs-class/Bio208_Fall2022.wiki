@@ -90,7 +90,7 @@
 
     Submit your TSV file and the markdown file.
 
-    In addition, submit a document (PDF file preferred) that gives the citations for the papers you used as sources for your table.
+    In addition, submit a document (PDF file preferred) that gives the citations for the papers you used as sources for your table. Format your citations in Chicago Manual of Style author-date format (this is one of the default formatting options included with Zotero).
 
 
 
