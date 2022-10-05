@@ -39,7 +39,7 @@
       * Generate a histogram showing the lengths of exons in *Cryptococcus*
       * Compute the mean and median length of an exon in *Cryptococcus*
       * Generate a boxplot comparing the distribution of gene and exons lengths across different chromosomes in *Cryptococcus*
-      * Generate a data frame that contains the top 10 genes with the largest number of exons in *Cryptococcus*
-      * Use the `gggenes` library to draw a schematic diagram showing the gene region and exon structure of the gene with the largest number of exons in the Cryptococcus genome.
+      * CHALLENGING: Generate a data frame that contains the top 10 genes with the largest number of exons in *Cryptococcus* (hint: grouping on the "parent" and "locus_name" columns will be useful for this task)
+      * By my calculations, the Cryptococcus gene with the most exons is [CNG02240](https://fungidb.org/fungidb/app/record/gene/CNG02240) which encodes a kinase that is likely involved in stress responses. Use the `gggenes` library to draw a schematic diagram showing the gene region and exon structure of CNG02240.
 
     Submit these computations in an R markdown document named `netid-assignment-06.Rmd` (replace `netid` with your actual netid). 
