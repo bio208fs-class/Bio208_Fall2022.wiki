@@ -22,6 +22,11 @@
     * [`saccharomyces_assembly_info.tsv`](https://github.com/Bio724/Bio724-Example-Data/raw/main/saccharomyces_assembly_info.tsv) -- a tab-delimited file of assembly stats for the S. cerevisiae reference genome
     * [`go_slim_mapping.tab`](http://sgd-archive.yeastgenome.org/curation/literature/go_slim_mapping.tab) -- a tab-delimited file giving Gene Ontology (GO) "Slim" Terms. See the companion [README](http://sgd-archive.yeastgenome.org/curation/literature/go_slim_mapping.README) and the discussion of [GO Subsets](http://geneontology.org/docs/go-subset-guide/) on the Gene Ontology consortium website.
 
+## In class lecture notes
+
+* [lecture06_inclass.Rmd](https://raw.githubusercontent.com/bio208fs-class/Bio208_Fall2022/main/workbook/lecture06_inclass.Rmd)
+
+
 ## Assignment
 
 ### Data files for assignment
