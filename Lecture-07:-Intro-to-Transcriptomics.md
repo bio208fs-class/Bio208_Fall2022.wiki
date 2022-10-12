@@ -1,7 +1,7 @@
 
 ## Biological topics
 
-* What types of functional features are annotated in genomes?
+* Measuring gene expression using 
 * Gene ontology
 
 
