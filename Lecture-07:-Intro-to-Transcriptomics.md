@@ -10,6 +10,8 @@
 * More adventures in R
 * Visualizing data using heat maps
 
+
+
 ### More Unix Tools
 
 * [Pipes and redirection](https://github.com/bio208fs-class/Bio208_Fall2022/blob/master/workbook/unix-pipes.md)
