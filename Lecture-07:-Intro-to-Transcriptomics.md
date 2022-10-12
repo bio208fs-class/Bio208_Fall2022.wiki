@@ -38,9 +38,9 @@ Read the following papers:
 
   * Kelliher CM, Leman AR, Sierra CS, Haase SB. Investigating Conservation of the Cell-Cycle-Regulated Transcriptional Program in the Fungal Pathogen, Cryptococcus neoformans. PLoS Genet. 2016 Dec 5;12(12):e1006453. doi: 10.1371/journal.pgen.1006453. PMID: 27918582; PMCID: PMC5137879.
 
-Answer the following questions:
+Answer the following questions, Cite any sources you used to answer these questions.
 
-  * What is polyadenylated RNA? What is complementary DNA (cDNA)? Why is polyadenylation relevant for making cDNA as part of the RNAseq protocol?  Cite any sources you used to answer these questions.
+  * What is polyadenylated RNA? What is complementary DNA (cDNA)? Why is polyadenylation relevant for making cDNA as part of the RNAseq protocol?  
 
   * What are 5' and 3' UTRs?
 
