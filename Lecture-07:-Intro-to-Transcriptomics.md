@@ -17,7 +17,7 @@
 
 ## Lecture LiveShare Link
 
-*
+* After class the R markdown notebook 
 
 
 
