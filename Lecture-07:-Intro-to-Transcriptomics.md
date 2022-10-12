@@ -33,7 +33,7 @@ Nagalakshmi U, Wang Z, Waern K, Shou C et al. The transcriptional landscape of t
 
   * [GEO Accession GSE11209](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11209) -- data from the first paper to describe the RNA-seq method:
 
-  *  
+  *  []()
 
 
 ## Assignment 07
