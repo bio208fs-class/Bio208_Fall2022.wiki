@@ -25,7 +25,7 @@
 * [RColorBrewer](https://cran.r-project.org/package=RColorBrewer) -- a package for specifying useful color schemes to represent data, based on [ColorBrewer 2.0](https://colorbrewer2.org/)
 
 
-## Example data
+## Data for class 
 
 * [GEO Accession GSE11209](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11209) -- data from the first paper to describe the RNA-seq method:
 
