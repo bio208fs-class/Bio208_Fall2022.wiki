@@ -7,6 +7,7 @@
 
 ## Computing topics
 
+* G
 * More adventures in R
 * Visualizing data using heat maps
 
