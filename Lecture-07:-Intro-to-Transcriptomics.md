@@ -36,7 +36,7 @@ Nagalakshmi U, Wang Z, Waern K, Shou C et al. The transcriptional landscape of t
     * `.tar` files are archives with multiple files. To "untar" the file once it's on your VM do:
 
       ```bash
-      tar xvf GSE11209_RAW.tar
+      $ tar xvf GSE11209_RAW.tar
       ```
 
       This will result in four files: 
