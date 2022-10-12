@@ -40,7 +40,7 @@ Read the following papers:
 
 Answer the following questions:
 
-  * What is polyadenylated RNA? What is complementary DNA (cDNA)? Why is polyadenylation relevant for making cDNA
+  * What is polyadenylated RNA? What is complementary DNA (cDNA)? Why is polyadenylation relevant for making cDNA during
 
   * Answer the following questions: a) What is an ontology? b) What were some of the key motivations for creating a standardized ontology for describing genes?; c) What are the three standard categories in gene ontologies? d) Give an example of how gene ontologies can be used in biological / biomedical investigation. Submit your answers as a PDF document.
     
