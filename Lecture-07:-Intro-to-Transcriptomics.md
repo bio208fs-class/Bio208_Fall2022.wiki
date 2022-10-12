@@ -42,7 +42,7 @@ Answer the following questions:
 
   * What is polyadenylated RNA? What is complementary DNA (cDNA)? Why is polyadenylation relevant for making cDNA as part of the RNAseq protocol?  Cite any sources you used to answer these questions.
 
-  * 
+  * What are 5' and 3' UTRs?
 
 * 
 
