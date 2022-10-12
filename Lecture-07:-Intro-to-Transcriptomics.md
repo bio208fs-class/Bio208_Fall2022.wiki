@@ -44,7 +44,9 @@ Answer the following questions, citing any sources you used to answer these ques
 
   * What are 5' and 3' UTRs?
 
-  * In what ways did RNA-seq help Nagalakshmi et al.  
+  * In what ways did RNA-seq help Nagalakshmi et al. improve the annotation of the yeast genome?
+
+
 
 * 
 
