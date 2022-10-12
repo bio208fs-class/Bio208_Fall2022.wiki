@@ -32,7 +32,7 @@
 Nagalakshmi U, Wang Z, Waern K, Shou C et al. The transcriptional landscape of the yeast genome defined by RNA sequencing. Science 2008 Jun 6;320(5881):1344-9. PMID: 18451266 [paper link](https://pubmed.ncbi.nlm.nih.gov/18451266/)
 
   * [GEO Accession GSE11209](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11209) 
-    * Use `wget` to download the file ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE11nnn/GSE11209/suppl/GSE11209_RAW.tar
+    * Use `wget` to download the file [GSE11209_RAW.tar](ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE11nnn/GSE11209/suppl/GSE11209_RAW.tar) 
 
   *  [Nagalakshmi_etal_2008_from_TableS4.xls](https://github.com/Bio724/Bio724-Example-Data/raw/main/Nagalakshmi_etal_2008_from_TableS4.xls) -- an excel file derived from the supplementary data of Nagalakshmi et al, giving the average log2(expression) of each yeast gene in their analysis
 
