@@ -22,11 +22,6 @@
   *  Nagalakshmi U, Wang Z, Waern K, Shou C et al. The transcriptional landscape of the yeast genome defined by RNA sequencing. Science 2008 Jun 6;320(5881):1344-9. PMID: 18451266 [paper link](https://pubmed.ncbi.nlm.nih.gov/18451266/)
 
 
-## In class activities
-
-* 
-
-
 ## Assignment 06
 
 
