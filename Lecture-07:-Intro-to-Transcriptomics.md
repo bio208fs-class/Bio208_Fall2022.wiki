@@ -30,7 +30,6 @@
 ## Assignment 06
 
 
-### Biological concept: Measuring gene expression
 
 Read the following papers: 
 
