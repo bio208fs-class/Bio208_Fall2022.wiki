@@ -15,7 +15,9 @@
 
 * [RNA-seq-overview.pdf](https://github.com/bio208fs-class/Bio208_Fall2022/raw/main/RNA-seq-overview.pdf)
 
-## L
+## Lecture LiveShare
+
+* 
 
 
 ## New R libraries
