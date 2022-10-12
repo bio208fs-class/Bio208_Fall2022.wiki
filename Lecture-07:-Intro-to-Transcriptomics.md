@@ -7,7 +7,7 @@
 
 ## Computing topics
 
-### 
+* More adventures in 
 
 ### More Unix Tools
 
