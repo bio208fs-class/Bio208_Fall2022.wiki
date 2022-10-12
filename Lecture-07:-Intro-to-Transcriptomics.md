@@ -13,7 +13,7 @@
 
 ## Slides
 
-* [Rhttps://github.com/bio208fs-class/Bio208_Fall2022/raw/main/RNA-seq-overview.pdf
+* [RNA-seq-overview.pdf](https://github.com/bio208fs-class/Bio208_Fall2022/raw/main/RNA-seq-overview.pdf)
 
 ## New R libraries
 
