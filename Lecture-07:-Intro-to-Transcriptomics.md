@@ -52,7 +52,7 @@ Nagalakshmi U, Wang Z, Waern K, Shou C et al. The transcriptional landscape of t
 
       ```bash
       $ gunzip GSM282598_README.txt.txt.gz
-      $ gunzip 
+      $ gunzip GSM282598_all.unique.exons.txt.gz
       ```
 
 
