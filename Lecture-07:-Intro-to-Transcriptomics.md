@@ -44,6 +44,8 @@ Answer the following questions, citing any sources you used to answer these ques
 
   * What are 5' and 3' UTRs?
 
+  * In what ways did RNA-seq analysis 
+
 * 
 
   * Answer the following questions: a) What is an ontology? b) What were some of the key motivations for creating a standardized ontology for describing genes?; c) What are the three standard categories in gene ontologies? d) Give an example of how gene ontologies can be used in biological / biomedical investigation. Submit your answers as a PDF document.
