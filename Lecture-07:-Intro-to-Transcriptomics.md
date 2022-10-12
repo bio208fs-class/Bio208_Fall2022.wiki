@@ -10,7 +10,9 @@
 * More adventures in R
 * Visualizing data using heat maps
 
-##
+## New R libraries
+
+* RColor
 
 ### More Unix Tools
 
