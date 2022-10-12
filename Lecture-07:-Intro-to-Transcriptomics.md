@@ -17,7 +17,7 @@
 
 ## Example data
 
-* GEO Accession 
+* GEO Accession GSE11209
 
 
 ## In class activities
