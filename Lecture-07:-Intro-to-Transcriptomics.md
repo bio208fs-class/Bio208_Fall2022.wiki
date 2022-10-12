@@ -48,7 +48,7 @@ Nagalakshmi U, Wang Z, Waern K, Shou C et al. The transcriptional landscape of t
       GSM282598_all.unique.junctions.txt.gz
       ```
 
-      The onces we care about are `GSM282598_README.txt.txt.gz` and `GSM282598_all.unique.exons.txt.gz`. These are zipped to minimize their size. To unzip them:
+      The ones we care about are `GSM282598_README.txt.txt.gz` and `GSM282598_all.unique.exons.txt.gz`. These are zipped to minimize their size. To unzip them:
 
       ```bash
       $ gunzip GSM282598_README.txt.txt.gz
