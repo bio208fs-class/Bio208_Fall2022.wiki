@@ -17,7 +17,8 @@
 
 ## Lecture LiveShare Link
 
-* 
+
+
 
 
 ## New R libraries
