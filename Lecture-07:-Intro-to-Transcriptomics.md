@@ -32,7 +32,7 @@
 
 ### Biological concept: Measuring gene expression
 
-* Read the following papers / websites: 
+* Read the following papers: 
 
   * [NIGMS: What is an ontology?](https://www.nigms.nih.gov/education/Inside-Life-Science/Pages/what-is-an-ontology.aspx)
 
