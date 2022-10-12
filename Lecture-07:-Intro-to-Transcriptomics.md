@@ -27,7 +27,7 @@
 
 * [RColorBrewer](https://cran.r-project.org/package=RColorBrewer) -- a package for specifying useful color schemes to represent data, based on [ColorBrewer 2.0](https://colorbrewer2.org/)
 
-* [viridisLite](https://sjmgarnier.github.io/viridisLite/) -- more useful color schemes
+* [viridis](https://sjmgarnier.github.io/viridis/) -- more useful color schemes
 
 * [readxl](https://readxl.tidyverse.org/) -- a package for reading tabular data from Microsoft Excel files.
 
