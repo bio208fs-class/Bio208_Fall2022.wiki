@@ -44,7 +44,7 @@ Answer the following questions, citing any sources you used to answer these ques
 
   * What are 5' and 3' UTRs?
 
-  * In what ways did RNA-seq analysis 
+  * In what ways did RNA-seq help Nagal 
 
 * 
 
