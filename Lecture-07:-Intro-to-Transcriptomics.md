@@ -39,8 +39,9 @@ Nagalakshmi U, Wang Z, Waern K, Shou C et al. The transcriptional landscape of t
       tar xvf GSE11209_RAW.tar
       ```
 
-      This will result in four files: GSM282598_README.txt.txt.gz
-GSM282598_all.unique.end3.txt.gz
+      This will result in four files: 
+      GSM282598_README.txt.txt.gz
+    GSM282598_all.unique.end3.txt.gz
 GSM282598_all.unique.exons.txt.gz
 GSM282598_all.unique.junctions.txt.gz
 
