@@ -30,7 +30,7 @@
 ## Assignment 06
 
 
-### Biological concept: RNA
+### Biological concept: Measuring gene expression
 
 * Read the following papers / websites: 
 
