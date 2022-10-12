@@ -7,7 +7,7 @@
 
 ## Computing topics
 
-* NCBI GEO -- the Gene Expression Omnibus
+* [NCBI GEO](https://www.ncbi.nlm.nih.gov/geo/) -- the Gene Expression Omnibus
 * More adventures in R
 * Visualizing data using heat maps
 
