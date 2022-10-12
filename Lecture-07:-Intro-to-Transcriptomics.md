@@ -30,7 +30,7 @@
 ## Assignment 06
 
 
-### Biological concept: Gene ontology
+### Biological concept: RNA
 
 * Read the following papers / websites: 
 
