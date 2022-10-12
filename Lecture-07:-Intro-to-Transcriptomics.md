@@ -24,6 +24,8 @@
 
 ## In class activities
 
+* 
+
 * Example data
   * [`ACT1-coding.fsa`](https://github.com/bio208fs-class/Bio208_Fall2022/raw/main/S288C_YOL086C_ADH1_coding.fsa) -- coding sequence for actin in Saccharomyces cerevisiae 
 
