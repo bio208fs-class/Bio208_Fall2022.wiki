@@ -17,7 +17,7 @@
 
 ## Example data
 
-* [GEO Accession GSE11209](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11209)
+* [GEO Accession GSE11209](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11209) -- data from this 
 
 
 ## In class activities
