@@ -26,39 +26,8 @@
 
 * 
 
-* Example data
-  * [`ACT1-coding.fsa`](https://github.com/bio208fs-class/Bio208_Fall2022/raw/main/S288C_YOL086C_ADH1_coding.fsa) -- coding sequence for actin in Saccharomyces cerevisiae 
 
-
-* Common unix text manipulation commands
-  * `less`, `head`, `tail`
-  * `echo`
-  * Redirection operators: `>`, `>>`, `<`  
-  * `cat`
-  * `tac` and `rev`
-  * `fold` (see also `fmt`)
-  * `tr`
-  * `sed`
-  * `sort`
-  * `uniq`
-  * `cut`
-    * Dealing with special characters such as `\n`, `\t`
-  * `paste`
-  * `join`
-
-* Looping or iterating at the command line using `for` loops or `parallel`
-
-* Introduction to [`awk`](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-awk/awk.md) [time allowing]
-
-* See the [GNU Coreutils manual](https://www.gnu.org/software/coreutils/manual/html_node/index.html#SEC_Contents) for additional details
-
-
-## Post class lecture notes with examples
-
-* [Lecture notes: Class Session 3](https://github.com/bio208fs-class/Bio208_Fall2022/blob/main/workbook/lecture03-notes.md)
-
-
-## Assignment 03
+## Assignment 06
 
 
 ### Biological concept: Gene ontology
