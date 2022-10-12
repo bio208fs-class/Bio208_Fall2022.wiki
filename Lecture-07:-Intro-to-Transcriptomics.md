@@ -15,10 +15,8 @@
 
 * [RColorBrewer](https://cran.r-project.org/package=RColorBrewer) -- a package for specifying useful color schemes to represent data, based on [ColorBrewer 2.0](https://colorbrewer2.org/)
 
-### More Unix Tools
 
-* [Pipes and redirection](https://github.com/bio208fs-class/Bio208_Fall2022/blob/master/workbook/unix-pipes.md)
-* [Unix core utilities](https://github.com/bio208fs-class/Bio208_Fall2022/blob/master/workbook/unix-coreutils.md)
+
 
 ## In class activities
 
