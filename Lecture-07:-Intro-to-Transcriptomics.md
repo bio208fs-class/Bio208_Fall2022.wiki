@@ -12,7 +12,7 @@
 
 ## New R libraries
 
-* RColor
+* [RColorBrewer
 
 ### More Unix Tools
 
