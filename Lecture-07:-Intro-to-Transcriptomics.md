@@ -1,7 +1,8 @@
 
 ## Biological topics
 
-* Measuring gene expression using 
+* Measuring gene expression using RNA-seq
+* 
 * Gene ontology
 
 
