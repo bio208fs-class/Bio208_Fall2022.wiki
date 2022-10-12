@@ -2,8 +2,7 @@
 ## Biological topics
 
 * Measuring gene expression using RNA-seq
-* Updating gene annotation using 
-* Gene ontology
+* Updating gene annotation using expression data
 
 
 ## Computing topics
