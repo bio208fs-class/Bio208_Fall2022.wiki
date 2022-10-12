@@ -12,7 +12,7 @@
 
 ## New R libraries
 
-* [RColorBrewer
+* [RColorBrewer](https://cran.r-project.org/package=RColorBrewer)
 
 ### More Unix Tools
 
