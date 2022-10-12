@@ -46,7 +46,7 @@ Answer the following questions, citing any sources you used to answer these ques
 
   * In what ways did RNA-seq help Nagalakshmi et al. improve the annotation of the yeast genome?
 
-  * How did RNA-seq help Kelliher et al. study and compare the cell cycle in Saccharomyces cerevisiae 
+  * How did RNA-seq help Kelliher et al. study and compare the cell cycle in Saccharomyces cerevisiae and 
 
 
 
