@@ -48,7 +48,7 @@ Nagalakshmi U, Wang Z, Waern K, Shou C et al. The transcriptional landscape of t
       GSM282598_all.unique.junctions.txt.gz
       ```
 
-      The onces we care about are `GSM282598_README.txt.txt.gz` and 
+      The onces we care about are `GSM282598_README.txt.txt.gz` and `GSM282598_all.unique.exons.txt.gz`. 
 
 
   *  [Nagalakshmi_etal_2008_from_TableS4.xls](https://github.com/Bio724/Bio724-Example-Data/raw/main/Nagalakshmi_etal_2008_from_TableS4.xls) -- an excel file derived from the supplementary data of Nagalakshmi et al, giving the average log2(expression) of each yeast gene in their analysis
