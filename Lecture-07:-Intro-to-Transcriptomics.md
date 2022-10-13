@@ -22,7 +22,6 @@
 * After class the R markdown notebook I build in class will be available here at https://github.com/pmagwene/bio208live
 
 
-
 ## New R libraries
 
 * [RColorBrewer](https://cran.r-project.org/package=RColorBrewer) -- a package for specifying useful color schemes to represent data, based on [ColorBrewer 2.0](https://colorbrewer2.org/)
