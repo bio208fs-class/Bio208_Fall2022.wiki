@@ -28,3 +28,8 @@ Kelliher CM, Leman AR, Sierra CS, Haase SB. Investigating Conservation of the Ce
 * CSV file derived from Supplementary table 2 in Kelliher et al.
 
   - [kelliher-scer-expression-data.csv](https://github.com/bio208fs-class/Bio208_Fall2022/raw/main/kelliher-scer-expression-data.csv)
+
+
+## Assignment
+
+- Read the chapter on [Clustering in R](https://bio723-class.github.io/Bio723-book/clustering-in-r.html) in the Bio 723 workbook.
