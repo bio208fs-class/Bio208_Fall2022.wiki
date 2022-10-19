@@ -15,7 +15,7 @@
 
 ## Lecture LiveShare Link
 
-* LiveShare link: https://prod.liveshare.vsengsaas.visualstudio.com/join?C2595A40B757DBD9CB911C19B039C0326CA0
+* LiveShare link: 
   
 * After class the R markdown notebook I build in class will be available here at https://github.com/pmagwene/bio208live
 
