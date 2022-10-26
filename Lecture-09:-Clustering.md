@@ -1,15 +1,10 @@
 
-## Biological topics
-
-* Transcriptional regulation
 
 ## Computing topics
 
 * Clustering methods
 
 ## Slides
-
-* [Transcriptional-regulation.pdf](https://github.com/bio208fs-class/Bio208_Fall2022/raw/main/Transcriptional-regulation.pdf)
 
 * [Intro-Clustering.pdf](https://github.com/bio208fs-class/Bio208_Fall2022/raw/main/Intro-Clustering.pdf)
 
@@ -19,6 +14,9 @@
   
 * After class the R markdown notebook I build in class will be available here at https://github.com/pmagwene/bio208live
 
+## New R libraries
+
+* [dendextend](https://github.com/talgalili/dendextend/) -- a library for working with tree-like structures in R.
 
 
 ## Data for in class work
@@ -32,4 +30,10 @@ Kelliher CM, Leman AR, Sierra CS, Haase SB. Investigating Conservation of the Ce
 
 ## Assignment
 
-- Read the chapter on [Clustering in R](https://bio723-class.github.io/Bio723-book/clustering-in-r.html) in the Bio 723 workbook.
+- Follow the instructions for installing the Python Conda Environment on your VM [at this link](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-python-1/managing-packages-with-conda.md)
+
+- Read Chapters 1 ("The way of the program) and 2 ("Variables, expressions and statements") in [Think Python, 2e](https://greenteapress.com/thinkpython2/html/index.html) by Allen Downey.
+
+- Submit a markdown document that has code blocks showing solutions to the exercises in the first two chapters of Think Python.
+  - [Chap 1 Exercises](https://greenteapress.com/thinkpython2/html/thinkpython2002.html#sec14)
+  - [Chap 2 Exercises](https://greenteapress.com/thinkpython2/html/thinkpython2003.html#sec25)

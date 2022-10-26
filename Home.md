@@ -19,4 +19,5 @@
 * [[lecture-05:-Introduction-to-R]]
 * [[lecture-06:-Visualizing-genome-features-in-R]]
 * [[Lecture-07:-Intro-to-Transcriptomics]]
-* [[Lecture-08:-Transcriptional-Regulation-and-Clustering]]
+* [[Lecture-08:-Transcriptional-Regulation]]
+* [[Lecture-09:-Clustering]]
