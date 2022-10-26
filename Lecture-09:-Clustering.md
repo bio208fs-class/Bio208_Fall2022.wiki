@@ -34,6 +34,7 @@ Kelliher CM, Leman AR, Sierra CS, Haase SB. Investigating Conservation of the Ce
 
 - Read Chapters 1 ("The way of the program) and 2 ("Variables, expressions and statements") in [Think Python, 2e](https://greenteapress.com/thinkpython2/html/index.html) by Allen Downey.
 
-- Submit a markdown document that has code blocks showing solutions to the exercises in the first two chapters of Think Python.
+- On your VM (or locally if you already have Python installed on your laptop) work through the exercises in the first two chapters of Think Python. Submit a markdown document that has code blocks showing your solutions these exercises.
+
   - [Chap 1 Exercises](https://greenteapress.com/thinkpython2/html/thinkpython2002.html#sec14)
   - [Chap 2 Exercises](https://greenteapress.com/thinkpython2/html/thinkpython2003.html#sec25)
