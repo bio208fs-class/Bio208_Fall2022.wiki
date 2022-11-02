@@ -19,6 +19,8 @@
 
 * [Jupyter Notebooks in VS Code](https://code.visualstudio.com/docs/datascience/jupyter-notebooks)
 
+* [Anaconda Python](https://www.anaconda.com/) -- if you'd like to install Python, Jupyter, etc on your laptop.
+
 
 ## Assignment
 
