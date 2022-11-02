@@ -8,7 +8,7 @@
 
 ## Lecture LiveShare Link
 
-* LiveShare link: https://prod.liveshare.vsengsaas.visualstudio.com/join?F7D62D7824F765D31ED4B0E27BD72EEF3C75
+* LiveShare link: https://prod.liveshare.vsengsaas.visualstudio.com/join?22EFC4CFA80587F9CCC179DE0AA633DEF744
   
 * [Intro to Python, Jupyter Notebook](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-python-1/intro-python-I.ipynb)
 
