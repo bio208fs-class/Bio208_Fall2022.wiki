@@ -5,12 +5,19 @@
 * Introduction to Python
 
 
+
 ## Lecture LiveShare Link
 
 * LiveShare link: 
   
-* After class the Jupyter notebook I build in class will be available here at https://github.com/pmagwene/bio208live
+* [Intro to Python Jupyter Notebook](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-python-1/intro-python-I.ipynb)
 
+## Resources
+
+* VS Code Extensions to install on your VM:
+  * Python, Pylance, and Jupyter 
+
+* [Jupyter Notebooks in VS Code](https://code.visualstudio.com/docs/datascience/jupyter-notebooks)
 
 
 ## Assignment
