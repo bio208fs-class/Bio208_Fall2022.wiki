@@ -8,9 +8,9 @@
 
 ## Lecture LiveShare Link
 
-* LiveShare link: 
+* LiveShare link: https://prod.liveshare.vsengsaas.visualstudio.com/join?F7D62D7824F765D31ED4B0E27BD72EEF3C75
   
-* [Intro to Python Jupyter Notebook](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-python-1/intro-python-I.ipynb)
+* [Intro to Python, Jupyter Notebook](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-python-1/intro-python-I.ipynb)
 
 ## Resources
 
