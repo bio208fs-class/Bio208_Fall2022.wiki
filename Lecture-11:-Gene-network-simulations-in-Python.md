@@ -20,6 +20,8 @@
 
   * [Advanced Version of the Cell Cycle Network Notebook](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-simulation-python/yeast-cell-cycle-TF-network-blank.ipynb)
 
+  * Another "simple" framework for modeling gene networks: [Coupled ODEs with Logic Approximations](https://github.com/bio208fs-class/Bio208_Fall2022/blob/main/GRNs-logic-approx.ipynb)
+
 
 ## In-class Assignments
 
