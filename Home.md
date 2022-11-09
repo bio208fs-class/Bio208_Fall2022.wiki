@@ -22,3 +22,4 @@
 * [[Lecture-08:-Transcriptional-Regulation]]
 * [[Lecture-09:-Clustering]]
 * [[Lecture-10:-Introduction-to-Python]]
+* [[Lecture-11:-Gene-network-simulations-in-Python]]
