@@ -18,6 +18,7 @@
 
   * Installing Pandas with conda on your VM. From the terminal execute: `conda install pandas`
 
+  * [Advanced Version of the Cell Cycle Network Notebook](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-simulation-python/yeast-cell-cycle-TF-network-blank.ipynb)
 
 
 ## In-class Assignments
