@@ -16,6 +16,8 @@
 
 * [Modeling the Yeast Cell Cycle Network](https://github.com/bio208fs-class/Bio208_Fall2022/blob/main/yeast-cell-cycle-TF-network-blank.ipynb)
 
+  * Installing Pandas with conda: `conda install pandas`
+
 
 
 ## In-class Assignments
