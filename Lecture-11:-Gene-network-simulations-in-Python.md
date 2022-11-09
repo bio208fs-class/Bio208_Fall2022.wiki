@@ -12,11 +12,17 @@
 
 ## Jupyter notebooks for in-class work
 
-* [Intro to Boolean Network Modeling in Python]()
+* [Intro to Boolean Network Modeling in Python](https://github.com/bio208fs-class/Bio208_Fall2022/blob/main/Intro-Boolean-Networks.ipynb)
 
-* [Modeling the Yeast Cell Cycle Network](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-simulation-python/yeast-cell-cycle-TF-network-blank.ipynb)
+* [Modeling the Yeast Cell Cycle Network](https://github.com/bio208fs-class/Bio208_Fall2022/blob/main/yeast-cell-cycle-TF-network-blank.ipynb)
 
 
 
-## In-class Assignment
+## In-class Assignments
 
+- See Jupyter notebooks above
+  
+
+## Homework assignment
+
+- Complete assignments 02 and 03 from the [Modeling the Yeast Cell Cycle Network](https://github.com/bio208fs-class/Bio208_Fall2022/blob/main/yeast-cell-cycle-TF-network-blank.ipynb) notebook.
