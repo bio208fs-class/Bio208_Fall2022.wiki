@@ -11,8 +11,8 @@
 ## Data
 
 * [example-table.tsv](https://github.com/bio208fs-class/Bio208_Fall2022/raw/main/data/example-table.tsv)
-* [SGD_features.tsv](https://github.com/bio208fs-class/Bio208_Fall2022/raw/master/data/SGD_features.tsv)
-* [chromosome_length.tsv](https://github.com/bio208fs-class/Bio208_Fall2022/raw/master/data/chromosome_length.tsv)
+* [SGD_features.tsv](https://raw.githubusercontent.com/bio208fs-class/Bio208_Fall2022/main/data/SGD_features.tsv)
+* [chromosome_length.tsv](https://raw.githubusercontent.com/bio208fs-class/Bio208_Fall2022/main/data/chromosome_length.tsv)
 
 
 ## Assignment
