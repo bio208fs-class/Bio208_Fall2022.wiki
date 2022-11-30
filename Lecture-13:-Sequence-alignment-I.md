@@ -23,9 +23,9 @@
 
 * Create FASTA files for the nucleotide and protein sequences of the Spike proteins by combining the sequences from the two coronaviruses into a single files. That is you should have one FASTA file with the Spike nucleotide sequences for both coronaviruses and one FASTA file with the the amino acid sequences for the two coronaviruses.
 
-* Using Jalview create pairwise alignments of the Spike protein nucleotide and amino acid sequences, and save the alignments you created as new FASTA files.
+* Using Jalview create pairwise alignments (see the `Calculate > Pairwise Alignment` menu item) of the Spike protein nucleotide and amino acid sequences, and save the alignments you created as new FASTA files.
 
-* What is the percent identity for the nucleotide and amino acid sequence alignments? Describe how you computed these values (or provide code showing your computations).
+* What is the percent identity for the nucleotide and amino acid sequence alignments? Describe how you arrived at these values.
 
 * Compare your amino acid alignments to Fig 3 of the Hu et al. paper given below:
 
