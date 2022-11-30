@@ -37,4 +37,6 @@
     
     -  What is the percent identity of the amino acid alignment in the RBD?
 
+* Submit your unaligned and aligned FASTA files and answers to the questions above on Sakai
+
 
