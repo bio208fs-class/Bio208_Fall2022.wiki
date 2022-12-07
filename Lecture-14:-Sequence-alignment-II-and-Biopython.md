@@ -115,10 +115,11 @@ Complete the following in a single Jupyter notebook.  For the steps involving NC
 2. Read each of those genomes using the SeqIO module from Biopython
 3. How long is each genome? Show how to compute this from the Seq objects representing each genome.
 4. Report the GC content of each genome?
+   - NOTE: If you're Biopython version is < 1.80, than the function `Bio.SeqUtils.gc_fraction` illustrated in the tutorial does not exist. Instead using `Bio.SeqUtils.GC` to get the GC percentage and convert this to a fraction.
 5. Extract the nucleotide sequences for the nucleocapsid protein (N) [remember to account for Python's 0-indexing]
 6. Translate the nucleotide sequences into amino acid sequences using Biopython
 7. Use `SeqIO` functionality to write the nucleocapsid protein amino acid sequences sequences for the three viruses into a single FASTA file
 8. Align the nucleocapsid proteins using MUSCLE
-9. Read the alignment back in using AlignIO
+9.  Read the alignment back in using AlignIO
 10. Identify all the variable sites in the alignment
 11. Calculate the percentage identity for the alignment
