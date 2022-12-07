@@ -64,7 +64,7 @@ The FASTA file of the genome we downloaded can now be found in:
 NC_045512.2/ncbi_dataset/data/genomic.fna 
 ```
 
-## Calling system calls from within Jupyter notebooks
+## Calling command line tools from within Jupyter notebooks
 
 Jupyter notebook support a number of ["magic" commands](https://ipython.readthedocs.io/en/stable/interactive/magics.html#) that change the behavior of notebook cells. One such command is `%system` which allows you to run shell commands from within a Jupyter notebook and capture the output. For example:
 
