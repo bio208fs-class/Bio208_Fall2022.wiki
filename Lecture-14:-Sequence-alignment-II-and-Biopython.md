@@ -108,16 +108,17 @@ Complete the following in a single Jupyter notebook.  For the steps involving NC
 
 
 1. Using the NCBI Datasets CLI tool download the genomes of the following three coronaviruses:
-  - Severe acute respiratory syndrome coronavirus 2 isolate Wuhan-Hu-1, complete genome, NC_045512.2
-  - Bat coronavirus RaTG13, complete genome, MN996532.2
-  - Middle East respiratory syndrome-related coronavirus isolate HCoV-EMC/2012, complete genome, NC_019843.3
-1. Read each of those genomes using the SeqIO module from Biopython
-1. How long is each genome? Show how to compute this from the Seq objects representing each genome.
-1. Report the GC content of each genome?
-1. Extract the nucleotide sequences for the nucleocapsid protein (N) [remember to account for Python's 0-indexing]
-1. Translate the nucleotide sequences into amino acid sequences using Biopython
-1. Use `SeqIO` functionality to write the nucleocapsid protein amino acid sequences sequences for the three viruses into a single FASTA file
-1. Align the nucleocapsid proteins using MUSCLE
-1. Read the alignment back in using AlignIO
-1. Identify all the variable sites in the alignment
-1. Calculate the percentage identity for the alignment
+     - Severe acute respiratory syndrome coronavirus 2 isolate Wuhan-Hu-1, complete genome, NC_045512.2
+     - Bat coronavirus RaTG13, complete genome, MN996532.2
+     - Middle East respiratory syndrome-related coronavirus isolate HCoV-EMC/2012, complete genome, NC_019843.3
+   
+2. Read each of those genomes using the SeqIO module from Biopython
+3. How long is each genome? Show how to compute this from the Seq objects representing each genome.
+4. Report the GC content of each genome?
+5. Extract the nucleotide sequences for the nucleocapsid protein (N) [remember to account for Python's 0-indexing]
+6. Translate the nucleotide sequences into amino acid sequences using Biopython
+7. Use `SeqIO` functionality to write the nucleocapsid protein amino acid sequences sequences for the three viruses into a single FASTA file
+8. Align the nucleocapsid proteins using MUSCLE
+9. Read the alignment back in using AlignIO
+10. Identify all the variable sites in the alignment
+11. Calculate the percentage identity for the alignment
